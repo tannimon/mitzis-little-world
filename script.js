@@ -41,7 +41,7 @@ function toggleTin(value){
   $('tin-base').inert=!value;$('tin-lid').inert=value;
   $('tin-lid').setAttribute('aria-expanded',String(value));
   $('start').hidden=value;$('chapters-panel').hidden=!value;$('close-tin').hidden=!value;
-  $('tin-message').textContent=value?'Choose any cookie to explore':'A little something to treasure';
+  $('tin-message').textContent=value?'Choose any cookie to explore':'For Mike & Cammie Sells';
   updateProgress();
   if(value) buttons[0].focus({preventScroll:true});else $('open-tin').focus({preventScroll:true});
 }
