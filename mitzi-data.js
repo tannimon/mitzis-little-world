@@ -1,6 +1,6 @@
 window.MITZI = {
   "title": "Mitzi’s Little World",
-  "cover": "assets/photos/040.webp",
+  "cover": "assets/photos/067.webp",
   "chapters": [
     {
       "id": "seaside",
