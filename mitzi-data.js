@@ -359,6 +359,11 @@ window.MITZI = {
       "body": "When the walks are over, there are soft blankets, cozy corners and warm laps to curl up in. It's been lovely watching Mitzi become more comfortable as she settles into her surroundings. These are some of our favorite little moments together.",
       "photos": [
         {
+          "src": "assets/photos/christmas-cuddles.webp",
+          "caption": "Christmas Eve cuddles with Adam and Breezy.",
+          "alt": "Adam and Breezy cuddling with Mitzi on Christmas Eve."
+        },
+        {
           "src": "assets/photos/064.webp",
           "caption": "A deeply restful sofa nap.",
           "alt": "A deeply restful sofa nap."
