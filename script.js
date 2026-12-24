@@ -3,7 +3,7 @@ const {chapters, cover} = window.MITZI;
 const $ = id => document.getElementById(id);
 let seen = new Set(), opened = false, chapterIndex = 0, photoIndex = 0;
 let savedFocus = null;
-const names = ['Seaside','Trail\nexplorer','Walking\nclub','Little\ncaptain','Silly\nmoments','Home\nsweet home','Two tails','Christmas\nlove'];
+const names = ['Seaside','Trail\nexplorer','Walking\nclub','Little\ncaptain','Silly\nmoments','Cozy\ncomforts','Two tails','Christmas\nlove'];
 $('cover-photo').src=cover;
 const story = $('story'), lightbox = $('lightbox');
 const buttons=[], links=[];

@@ -87,7 +87,7 @@ window.MITZI = {
       "id": "trails",
       "title": "Little trail explorer",
       "desc": "Woodland walks & places to discover.",
-      "body": "From sandy paths to leafy trails and open lawns, Mitzi is getting to know her corner of Washington. Fort Worden and Fort Townsend appear in the walking reports (there was even a rainbow at Fort Townsend!); these pictures are a collection of adventures around the Port Townsend area rather than a map of exact locations.",
+      "body": "From sandy paths to leafy trails and open lawns, Mitzi has been exploring the beautiful areas around Port Townsend. Every outing brings new sights, smells and little adventures to discover.",
       "photos": [
         {
           "src": "assets/photos/027.webp",
@@ -161,8 +161,8 @@ window.MITZI = {
         },
         {
           "src": "assets/photos/072.webp",
-          "caption": "Out for a family walk.",
-          "alt": "Out for a family walk."
+          "caption": "Out for a walk together.",
+          "alt": "Out for a walk together."
         },
         {
           "src": "assets/photos/073.webp",
@@ -354,9 +354,9 @@ window.MITZI = {
     },
     {
       "id": "home",
-      "title": "Home sweet home",
+      "title": "Cozy comforts",
       "desc": "Soft blankets, warm laps & peaceful naps.",
-      "body": "When the walks are over, there are cozy corners to choose from, people to snuggle with, and all sorts of blankets to investigate. These little everyday moments are some of our favorites. They show how much of our daily life Mitzi has become.",
+      "body": "When the walks are over, there are soft blankets, cozy corners and warm laps to curl up in. It's been lovely watching Mitzi become more comfortable as she settles into her surroundings. These are some of our favorite little moments together.",
       "photos": [
         {
           "src": "assets/photos/064.webp",
@@ -410,8 +410,8 @@ window.MITZI = {
         },
         {
           "src": "assets/photos/099.webp",
-          "caption": "Relaxing at home.",
-          "alt": "Relaxing at home."
+          "caption": "Enjoying a quiet moment.",
+          "alt": "Enjoying a quiet moment."
         },
         {
           "src": "assets/photos/100.webp",
@@ -426,8 +426,8 @@ window.MITZI = {
     {
       "id": "two-tails",
       "title": "The tale of two tails",
-      "desc": "Mitzi & Sawyer: the growing pack bond.",
-      "body": "We wondered how sharing a home would go. At first, there was a very respectable amount of personal space. Then came resting near each other, playing together, sharing laps, and eventually the sort of snuggling that makes us smile every time. These photos tell that story in stages of closeness, not a precise timeline.",
+      "desc": "Mitzi & Sawyer: a developing friendship.",
+      "body": "One of the things we've been most curious about is how Mitzi and Sawyer would get along. From giving each other plenty of personal space to resting closer together, playing and occasionally sharing a blanket, they're getting to know each other in their own time. We're enjoying watching this little friendship develop.",
       "photos": [
         {
           "src": "assets/photos/065.webp",
@@ -471,8 +471,8 @@ window.MITZI = {
         },
         {
           "src": "assets/photos/077.webp",
-          "caption": "Personal space has officially become a shared resource.",
-          "alt": "Personal space has officially become a shared resource."
+          "caption": "Personal space is becoming a little more negotiable!",
+          "alt": "Personal space is becoming a little more negotiable!"
         },
         {
           "src": "assets/photos/098.webp",
@@ -487,13 +487,13 @@ window.MITZI = {
     {
       "id": "christmas",
       "title": "A little Christmas note",
-      "desc": "From Mitzi, with all our love.",
-      "body": "Merry Christmas! I have so many new smells to investigate, friends to walk with, and soft blankets to curl up in. Sawyer and I are learning all about being a little pack of our own.\n\nI hope these photographs make you smile and give you a little window into my days. No matter how big my little world gets, you are still such an important part of it.\n\nSending you lots of poodle kisses and all our love.\n\nLove, Mitzi\n(with Scott, Tanni & Sawyer)",
+      "desc": "With love from all of us.",
+      "body": "Merry Christmas, Mike & Cammie!\n\nWe wanted to share a few of the little moments we've enjoyed with Mitzi over the past couple of months.\n\nWe know how much she means to you, and we hope exploring this little collection brings you as many smiles as we've had putting it together.\n\nWith love,\n\nScott, Tanni, Sawyer & Mitzi",
       "photos": [
         {
           "src": "assets/photos/104.webp",
-          "caption": "Christmas wishes from our little family.",
-          "alt": "Christmas wishes from our little family."
+          "caption": "Christmas wishes from all of us.",
+          "alt": "Christmas wishes from all of us."
         },
         {
           "src": "assets/photos/077.webp",
