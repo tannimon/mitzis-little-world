@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#29483e">
+<title>Mitzi’s Little World · Christmas 2026</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+<header class="masthead"><span class="sprig" aria-hidden="true">❧</span><span>Christmas 2026</span><span class="sprig mirror" aria-hidden="true">❧</span></header>
+<main class="layout">
+<section class="intro">
+<p class="eyebrow"><span></span> A little gift, with so much love <span></span></p>
+<h1>Mitzi’s<br><em>Little World</em></h1>
+<p class="lede">A tin full of adventures, new friends, cozy moments, and one very loved little poodle.</p>
+<p class="gift-note">For you, this Christmas — a little window into Mitzi’s days in Port Townsend.</p>
+<div id="start">
+<button id="open-tin" class="primary">Open the cookie tin <span aria-hidden="true">→</span></button>
+<p class="hint">Pick a cookie to find a piece of her story.</p>
+</div>
+<section id="chapters-panel" class="chapters-panel" hidden>
+<div class="progress"><span id="progress-label">0 of 8 cookies opened</span><div class="progress-track" role="progressbar" aria-labelledby="progress-label" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="progress-fill"></span></div></div>
+<div id="chapter-list" class="chapter-list"></div>
+</section>
+</section>
+<section class="tin-area" aria-label="Mitzi’s Christmas cookie tin">
+<div class="tin-stage" id="tin-stage">
+<div class="tin-base" id="tin-base" inert>
+<div class="tin-rim"></div><div class="tin-liner"></div><div id="cookies" class="cookies"></div>
+</div>
+<button id="tin-lid" class="tin-lid" aria-label="Open Mitzi’s cookie tin" aria-expanded="false">
+<span class="lid-border"></span><span class="lid-dots"></span><span class="lid-panel">
+<span class="lid-top"><span aria-hidden="true">✧</span> A CHRISTMAS ASSORTMENT <span aria-hidden="true">✧</span></span>
+<span class="lid-title">Mitzi’s<br><em>Little World</em></span>
+<span class="portrait-frame"><img id="cover-photo" alt="Mitzi, the little white toy poodle" /></span>
+<span class="lid-bottom">MADE OF LITTLE MOMENTS<br><span class="lid-year">· 2026 ·</span></span>
+</span><span class="lid-leaf leaf-left" aria-hidden="true">❧</span><span class="lid-leaf leaf-right" aria-hidden="true">❧</span>
+</button>
+</div>
+<div class="under-tin"><span aria-hidden="true">✦</span><span id="tin-message">A little something to treasure</span><span aria-hidden="true">✦</span></div>
+<button id="close-tin" class="quiet" hidden>Close tin</button>
+</section>
+</main>
+<footer>With love from Scott, Tanni, Sawyer &amp; Mitzi <span aria-hidden="true">♡</span></footer>
+</div>
+<dialog id="story" aria-labelledby="story-title">
+<div class="dialog-inner">
+<div class="dialog-head"><p class="eyebrow" id="story-kicker"></p><button id="close-story" aria-label="Close memory" class="icon-button">×</button></div>
+<div class="story-title-row"><h2 id="story-title"></h2></div>
+<div class="story-content">
+<div class="story-text"><p id="story-body"></p><blockquote id="walker-quote" hidden><p id="quote-text"></p><cite id="quote-by"></cite></blockquote></div>
+<div class="album">
+<div class="photo-frame"><button id="zoom-photo" class="photo-button" aria-label="Enlarge photo"><img id="story-photo" alt=""><span class="zoom-hint">⤢</span></button><button id="photo-back" class="album-arrow prev" aria-label="Previous photo">‹</button><button id="photo-next" class="album-arrow next" aria-label="Next photo">›</button></div>
+<div class="photo-meta"><p id="photo-caption" aria-live="polite"></p><span id="photo-count"></span></div>
+<div class="thumbs" id="thumbs" aria-label="Choose a photo"></div>
+</div>
+</div>
+<nav class="story-nav" aria-label="Cookie navigation"><button class="secondary" id="prev-story">← Previous cookie</button><button class="secondary" id="next-story">Next cookie →</button></nav>
+</div>
+</dialog>
+<dialog id="lightbox" aria-label="Enlarged photo"><div class="lightbox-inner"><button class="icon-button" id="close-zoom" aria-label="Close enlarged photo">×</button><img id="large-photo" alt=""><p id="large-caption"></p></div></dialog>
+<script src="mitzi-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
